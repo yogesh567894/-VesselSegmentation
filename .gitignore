@@ -1,0 +1,29 @@
+*.pth
+*.png
+*.gif
+*.tif
+
+runs/
+data/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv*/
+.venv/
+
+# Notebook and local debug outputs
+.ipynb_checkpoints/
+debug_output.txt
+
+# Local installers and archives
+*.exe
+*.zip
+
+# Build or temporary folders
+dist/
+build/
+distutils_src/
